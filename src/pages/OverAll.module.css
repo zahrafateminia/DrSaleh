@@ -1,0 +1,63 @@
+ 
+.section{
+ margin-bottom: 160px; 
+  padding: 0px 200px 0px 200px;
+  direction: rtl;
+  color: #312E2E;  
+  text-align: justify;  
+  font-family:"Vazirmatn";
+ }
+.all { 
+font-size: 20px;
+text-align: justify;   
+font-family:"Vazirmatn";
+} 
+.nora{
+  margin-top: 80px;
+  width: 100%;
+}
+.section h1{
+  font-size: 26px;
+  font-family:"Vazirmatn";
+  margin-bottom: 17px;
+  margin-top: 19px;
+}
+.all h2{
+  line-height: 35px;
+  margin-bottom: 19px;
+  font-size: 20px;
+  font-family:"Vazirmatn";
+}
+.all ol{padding: 0px 19px; 
+  font-size: 19px;
+  line-height: 30px;
+}
+.all img{
+  width: 300px;
+  margin:  40px 0px;
+} 
+ 
+@media (max-width: 912px){
+  .section{
+   padding:25px;  
+  }
+  .all img{
+    width: 300px;
+    margin:  40px 0px;
+  } 
+  p{
+    font-size: 18px;
+    padding:5px;
+  }
+  .nora{
+    margin-top: 10px;
+    width: 100;
+  } 
+  .all h2{
+    margin-top: 13px;
+    margin-bottom: 10px;
+  }
+ } 
+ 
+
+ 

@@ -1,0 +1,14 @@
+ 
+
+.over{
+  padding: 70px;
+  font-size: 20px;
+}
+
+@media (max-width: 780px){
+  .over{
+    padding: 0px; 
+  font-size: 25px;
+  }
+
+  }

@@ -1,0 +1,14 @@
+.join{
+ display: flex; 
+}
+   
+.ul{
+  font-size:"20px";
+  direction:"rtl";
+ 
+}
+@media (max-width: 860px){
+    .join {
+      flex-direction: column;
+    }
+}

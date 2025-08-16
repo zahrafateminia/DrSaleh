@@ -1,0 +1,30 @@
+.ul li{
+    font-size: 17px;
+   
+}
+.ul ul{
+    font-size: x-large;
+    margin-top: 13px;
+    
+}
+ 
+    
+ 
+@media (max-width: 860px){
+    .ul li{
+        font-size: 19px;
+    }
+    
+    .ul  {
+     
+     margin-top: 13px;
+    
+     
+     font-size:15px;
+     
+
+    }
+    .academy{
+        padding: 0;
+    }
+}

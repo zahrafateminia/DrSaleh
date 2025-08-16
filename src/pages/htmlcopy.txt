@@ -1,0 +1,906 @@
+    <!-- Spinner Start -->
+    <div
+      id="spinner"
+      class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center"
+    >
+      <div
+        class="spinner-border text-primary"
+        style="width: 3rem; height: 3rem"
+        role="status"
+      >
+        <span class="sr-only">Loading...</span>
+      </div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Topbar Start -->
+    <div class="container-fluid bg-dark px-5 d-none d-lg-block">
+      <div class="row gx-0 align-items-center" style="height: 45px; direction: ltr;">
+        <div class="col-lg-8 text-center text-lg-start mb-lg-0">
+          <div class="d-flex flex-wrap">
+             <a href="tel:09368848083" class="text-light me-4"
+              ><i class="fas fa-phone-alt text-primary me-2"></i>+09368848083 </a
+            >
+            <a 
+            href="mailto:saleh.naseri@yahoo.com"
+             class="text-light me-0"
+              ><i class="fas fa-envelope text-primary me-2"></i
+              >saleh.naseri@yahoo.com</a
+            >
+          </div>
+        </div>
+        <div class="col-lg-4 text-center text-lg-end">
+          <div class="d-flex align-items-center justify-content-end">
+            <a
+            href="hhttps://t.me/@NaseriSaleh"
+               class="btn btn-light btn-square border rounded-circle nav-fill me-3"
+              ><i class="fab fa-telegram"></i
+            ></a>
+           
+            
+            <a
+              href="https://www.instagram.com/drsalehnaseri/"
+              class="btn btn-light btn-square border rounded-circle nav-fill me-3"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a
+            href="https://wa.me/09368848083 "
+              class="btn btn-light btn-square border rounded-circle nav-fill me-0"
+              ><i class="fab fa-whatsapp"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Topbar End -->
+
+    <!-- Navbar & Hero Start -->
+    <div class="container-fluid position-relative p-0" 
+     style="direction: ltr;">
+
+      <nav
+        class="navbar navbar-expand-lg navbar-light bg-white px-4 px-lg-5 py-3 py-lg-0">
+        <a href="index.html" class="navbar-brand p-0">
+          <h1 class="text-primary m-0">
+           </h1>
+          <img src="img/logonaseri.png" alt="Logo">
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarCollapse">
+          <span class="fa fa-bars"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+          <div class="navbar-nav ms-auto py-0">
+             <a href="about.html" class="nav-item nav-link">در مورد ما</a>
+            <a href="blog.html" class="nav-item nav-link"> مقالات </a>
+            <a href="contact.html" class="nav-item nav-link">ارتباط با ما</a>
+            <div class="nav-item dropdown">
+              <a href="patients.html"
+                class="nav-link dropdown-toggle"
+                data-bs-toggle="dropdown">  
+                گزارش درمان برخی بیمارن  
+                  </a>
+              <div class="dropdown-menu m-0">
+                <a href=" #" class="dropdown-item">  بیماری مبتلا به گیلن باره و آسیب نخاعی
+                  </a>
+                 <a href="#" class="dropdown-item">
+                  بیماری مبتلا به سکته مغزی و اختلال بلع 
+                </a>
+                 <a href="#" class="dropdown-item">4بیمار</a>
+
+                <a href="404.html" class="dropdown-item">404 </a>
+              </div>
+            </div>
+            <a href="index.html" class="nav-item nav-link">   صفحه نخست  </a>
+          </div>
+          <a
+            href="consulting.html"
+            class="btn btn-primary rounded-pill text-white py-2 px-4 flex-wrap flex-sm-shrink-0"
+            >مشاوره رایگان فیزیوتراپی</a>
+        </div>
+      </nav>
+     
+   
+ 
+
+      <!-- Carousel Start -->
+      <div class="header-carousel owl-carousel">
+        <div class="header-carousel-item">
+            <img src="img/carousel-2.jpg" class="img-fluid w-100" alt="Image">
+            <div class="carousel-caption">
+                <div class="carousel-caption-content p-3">
+                    <h5 class="text-white text-uppercase fw-bold mb-4" style="letter-spacing: 3px;">   وبسایت آموزشی</h5>
+                    <h1 class="display-1 text-capitalize text-white mb-4">  دکتر صالح ناصری</h1>
+                    <p class="mb-5 fs-5"> امیدواریم این سایت گامی در جهت اطلاعات
+                      صحیح و درنتیجه تشخیص و درمان سریع تر
+                      و درمان ماندگار تر بیماران باشد 
+                    </p>
+                    <a class="btn btn-primary rounded-pill text-white py-3 px-5" href="contact.html">نوبت دهی</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-carousel-item">
+            <img src="img/Drnaseri.png" class="img-fluid w-100" alt="Image">
+            <div class="carousel-caption">
+                <div class="carousel-caption-content p-3">
+                    <h5 class="text-white text-uppercase fw-bold mb-4" style="letter-spacing: 3px;"> </h5>
+                    <h1 class="display-1 text-capitalize text-white mb-4">دکتر صالح ناصری</h1>
+                    <p class="mb-5 fs-5 animated slideInDown">  
+                      امیدواریم این سایت گامی در جهت اطلاعات
+صحیح و درنتیجه تشخیص و درمان سریع تر
+و درمان ماندگار تر بیماران باشد
+                    </p>
+                    <a class="btn btn-primary rounded-pill text-white py-3 px-5" href="contact.html">نوبت دهی</a>
+                </div>
+            </div>
+        </div>
+    </div>
+      <!-- Carousel End -->
+    
+    <!-- Navbar & Hero End -->
+
+    <!-- Services Start -->
+    <div class="container-fluid service ">
+      <div class="container py-5">
+        <div class="section-title mb-5 wow  " data-wow-delay="0.2s">
+          <h1 class="display-3 mb-3">هدف سایت</h1>
+          <p class="mb-0 " style="text-align: justify; color: black;">
+            این وبسایت با هدف معرفی فیزیوتراپی و ارائه اطلاعات معتبر پیرامون
+            اختلالات و دردهای اسکلتی عضلانی و همچنین مشاوره به بیماران راه
+            اندازی شده است. درصدد هستیم مطالب از منابع معتبر و حتما با ذکر آن
+            منابع ارائه شوند چراکه متاسفانه بسیاری از مطالب علوم پزشکی موجود در
+            سایت ها و فضای مجازی حاوی اطلاعات غلط، ناکامل و تکراری هستند که می
+            توانند ایجاد سردرگمی، گمراهی و حتی وسواس فکری در افراد جستجوگر کنند.
+            لذا امیدوارم که این سایت گامی در جهت تشخیص و درمان سریع تر و
+            ماندگارتر بیماران باشد. چنانچه هرگونه انتقادی به مطالب و یا هر قسمت
+            از سایت دارید لطفا در جهت ارتقا سایت آن را با ما در میان بگذارید.
+            برای ارتباط با ما و ارسال نظرات خود به قسمت تماس با ما مراجعه کنید.
+          </p>
+        </div>
+        <div class="row g-4 justify-content-center">
+          <div
+            class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp"
+            data-wow-delay="0.1s"
+          >
+            <div class="service-item rounded">
+              <div class="service-img rounded-top">
+                <img
+                  src="img/service-1.jpg"
+                  class="img-fluid rounded-top w-100"
+                  alt=""
+                />
+              </div>
+              <div class="service-content rounded-bottom bg-light p-4 rtl">
+                <div class="service-content-inner">
+                    <a  href="#" class="pe-auto">
+                  <h5 class="mb-4"> تخلیه آب ریه با فیزیوتراپی  </h5>
+                </a>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp"
+            data-wow-delay="0.3s"
+          >
+            <div class="service-item rounded">
+              <div class="service-img rounded-top">
+                <img
+                  src="img/service-2.jpg"
+                  class="img-fluid rounded-top w-100"
+                  alt=""
+                />
+              </div>
+              <div class="service-content rounded-bottom bg-light p-4">
+                <div class="service-content-inner">
+                    <a  href="#" class="pe-auto">
+                  <h5 class="mb-4">گیت ترینر و راه اندازی</h5>
+                  </a>
+                 
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp"
+            data-wow-delay="0.5s"
+          >
+            <div class="service-item rounded">
+              <div class="service-img rounded-top">
+                <img
+                  src="img/service-3.jpg"
+                  class="img-fluid rounded-top w-100"
+                  alt=""
+                />
+              </div>
+              <div class="service-content rounded-bottom bg-light p-4">
+                <div class="service-content-inner">
+                    <a  href="#" class="pe-auto">
+                  <h5 class="mb-4">تریگر پوینت و درای نیدلینگ</h5>
+                  </a>
+               
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp"
+            data-wow-delay="0.7s"
+          >
+            <div class="service-item rounded">
+              <div class="service-img rounded-top">
+                <img
+                  src="img/service-4.jpg"
+                  class="img-fluid rounded w-100"
+                  alt=""
+                />
+              </div>
+              <div class="service-content rounded-bottom bg-light p-4">
+                <div class="service-content-inner">
+                    <a  href="#" class="pe-auto">
+                  <h5 class="mb-4">
+                    تمرین درمانی در فیزیوتراپی</h5>
+                
+                </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp"
+            data-wow-delay="0.1s"
+          >
+            
+      </div>
+    </div>
+    <!-- Services End -->
+
+    <!-- About Start -->
+    <div class="container-fluid about bg-light py-5">
+      <div class="container py-5">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5 wow " data-wow-delay="0.2s">
+          
+            <div class="about-img pb-5 ps-5">
+            
+                <img
+                  src="img/gate.jpg"
+                  class="img-fluid w-100 h-100"
+                  alt="Image"
+                />
+             </div>
+          </div>
+          <div class="col-lg-7  wow " data-wow-delay="0.4s">
+            <div class="section-title text-end mb-5">
+              <h4 class=" pe-3 mb-0">تحولی در درمان، همگام با کشورهای پیشرفته  </h4>
+              <h1 class="display-7 mb-4 font-weight-bold">
+                به کاری گیری سونوگرافی اسکلتی عضلانی در فیزیوتراپی
+              </h1>
+              <p class="mb-4 " style=" color: black; text-align: justify;">
+                یکی از ابزارهایی که در سال‌های اخیر جایگاه مهم و رو به رشدی در فیزیوتراپی پیدا کرده است، ابزار سونوگرافی است.
+                سونوگرافی اسکلتی عضلانی اعتبار زیادی دارد و به کارگیری آن می‌تواند تحولی در نتایج درمان فیزیوتراپی ایجاد کند.
+                در این راستا در تلاشیم همگام با کشورهای پیشرفته، جز پیشگامان به کارگیری و معرفی این ابزار مهم در فیزیوتراپی در کشور عزیزمان ایران باشیم.
+              </p>
+              
+              <a
+                href="#"
+                class="btn btn-primary rounded-pill text-white py-3 px-5"
+                >اطلاعات بیشتر</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    
+    <!-- About End -->
+
+    <!-- Feature Start -->
+    <div class="container-fluid feature   " style="direction: rtl;" >
+      <div class="container  ">
+         
+        <div class="row g-4 justify-content-center">
+          <div
+            class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp"
+            data-wow-delay="0.1s"
+          >
+            <div class="row-cols-1 feature-item p-4">
+              <div class="col-12">
+                <div class="feature-icon mb-4">
+                  <div class="p-3 d-inline-flex bg-white rounded">
+                    
+                    <i >
+                        
+                        <img
+                        height="100px"     
+                        width="auto"
+                        src="img/handTos.png"
+                        alt="Physiotherapy"
+                         />
+                    </i>
+                  </div>
+                </div>
+                <div class="feature-content d-flex flex-column">
+                    <a href="#">
+                  <h5 class="mb-4">فیزیوتراپی چیست؟</h5>
+                </a>
+                  <p class="mb-0">
+                    ارتقاء سلامت و اصلاح سبک سطح زندگی، با استفاده از تکنیک های بهینه سازی سیستم حرکتی
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div
+            class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp"
+            data-wow-delay="0.3s"
+          >
+            <div class="row-cols-1 feature-item p-4">
+              <div class="col-12">
+                <div class="feature-icon mb-4">
+                  <div class="p-3 d-inline-flex bg-white rounded">
+                    <i class="">
+                        <img
+                        height="100px"     
+                        width="auto"
+                        src="img/handTos.png"
+                        alt="backpain"
+                         />
+                    </i>
+                  </div>
+                </div>
+                <div class="feature-content d-flex flex-column">
+                    <a href="#">
+                        <h5 class="mb-4">همه چیز در مورد کمردرد​</h5>
+                    </a>
+                  <p class="mb-0">
+                    از پیشگیری تا تشخیص و درمان کمردرد​ (یکی ازشایع ترین کیس های فیزیوتراپی) مبتنی بر دانش روز
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp"
+            data-wow-delay="0.5s"
+          >
+            <div class="row-cols-1 feature-item p-4">
+              <div class="col-12">
+                <div class="feature-icon mb-4">
+                  <div 
+                  class="p-3 rounded bg-white " >
+      
+                    
+                    <i  >
+                        <img
+                         height="100px"     
+                        width="auto"
+                        src="img/handTos.png"
+                    alt="Tos"
+                  />
+                    </i>
+                  </div>
+                </div>
+                <div class=" d-flex feature-content  flex-column">
+                    <a href="#">
+                  <h5 class="mb-4  "  >سندرم خروجی قفسه سینه (TOS)</h5>
+                </a>
+                  <p class="mb-0">
+                      نگاه دقیقی به   بیماری TOS شانه درد به دلیل درگیری عروق و اعصاب دست
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp"
+            data-wow-delay="0.7s"
+          >
+            <div class="row-cols-1 feature-item p-4" >
+              <div class="col-12  " >
+                <div class="feature-icon mb-4 ">
+                  <div class="p-3 d-inline-flex bg-white rounded">
+                    <i class=" ">
+                        <img
+                            height="100px"     
+                            width="auto"
+                            src="img/handTos.png"
+                            alt="CRPS"
+                        />
+                    </i>
+                  </div>
+                </div>
+                <div class="feature-content d-flex flex-column">
+                    <a href="#">
+                  <h5 class="mb-4">سندرم درد منطقه‌ ای پیچیده (CRPS)</h5>
+                </a>
+                  <p class="mb-0"> 
+                  حساسیت به لمس وعلائمی شبیه حس سوختگی در دست یا پا
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-12 text-center wow fadeInUp" data-wow-delay="0.2s">
+            
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Feature End -->
+
+     <!-- Acoordion Start -->
+     <!-- <h1 style="text-align: center; margin-bottom: 25px; margin-top: 25px;">سوالات کاربردی</h1>
+     <div class="accordion" id="accordionExample" >
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingOne">
+          <button  class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+            ممکن است کسی که دائم می گوید درد دارم دروغ بگوید و یا مشکل روانی داشته باشد؟          </button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+          <div class="accordion-body">
+            این ذهنیت که گاهی حتی در مواجهه برخی پزشکان با بیماران وجود دارد، بسیار بی انصافی است. متاسفانه درد دیده نمی شود و به همین دلیل حق نداریم کسی را اینگونه قضاوت کنیم و اگر نمی توانیم به فرد کمک کنیم لااقل نمک روی زخم او نپاشیم.          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingTwo">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+            بیرون زدگی دیسک کمر یا گردن در نهایت درمان می شود؟          </button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+          <div class="accordion-body">
+            در موارد زیادی خود بدن ما بیرون زدگی های دیسک را ترمیم می کند ولی هر دردی هرچه مزمن تر بشود به دلیل اینکه کل سیستم حرکتی را کم کم مختل می کند درمان سخت تر و طولانی تری دارد. ادامه مطلب        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingThree">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+            چگونه از سلامت اسکلتی عضلانی کودک مان مطمئن شویم؟
+          </button>
+        </h2> -->
+        <!-- <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+          <div class="accordion-body">
+            فیزیوتراپیست ها با علم حرکت می‌توانند در جهت پیشگیری از آسیب و شناسایی اختلالات حرکتی، افراد سالم مثل کودکان را نیز بصورت اختصاصی ارزیابی کنند و در صورت نیاز ملاحظات لازم را تذکر دهند.           </div>
+        </div>
+      </div>
+    </div>
+
+     
+        </div>
+      </div>
+    </div> -->
+
+          <!-- Acoordion End -->
+
+ 
+              
+
+    <!-- Book Appointment Start -->
+    <!-- <div class="container-fluid appointment py-5">
+      <div class="container py-5">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6 wow fadeInLeft" data-wow-delay="0.2">
+            <div class="section-title text-start">
+              <h4 class="sub-title pe-3 mb-0">Solutions To Your Pain</h4>
+              <h1 class="display-4 mb-4">
+                Best Quality Services With Minimal Pain Rate
+              </h1>
+              <p class="mb-4">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat
+                deleniti amet at atque sequi quibusdam cumque itaque repudiandae
+                temporibus, eius nam mollitia voluptas maxime veniam
+                necessitatibus saepe in ab? Repellat!
+              </p>
+              <div class="row g-4">
+                <div class="col-sm-6">
+                  <div class="d-flex flex-column h-100">
+                    <div class="mb-4">
+                      <h5 class="mb-3">
+                        <i class="fa fa-check text-primary me-2"></i> Body
+                        Relaxation
+                      </h5>
+                      <p class="mb-0">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing
+                        elit. Et deserunt qui cupiditate veritatis enim ducimus.
+                      </p>
+                    </div>
+                    <div class="mb-4">
+                      <h5 class="mb-3">
+                        <i class="fa fa-check text-primary me-2"></i> Body
+                        Relaxation
+                      </h5>
+                      <p class="mb-0">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing
+                        elit. Et deserunt qui cupiditate veritatis enim ducimus.
+                      </p>
+                    </div>
+                    <div class="text-start mb-4">
+                      <a
+                        href="#"
+                        class="btn btn-primary rounded-pill text-white py-3 px-5"
+                        >More Details</a
+                      >
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="video h-100">
+                    <img
+                      src="img/video-img.jpg"
+                      class="img-fluid rounded w-100 h-100"
+                      style="object-fit: cover"
+                      alt=""
+                    />
+                    <button
+                      type="button"
+                      class="btn btn-play"
+                      data-bs-toggle="modal"
+                      data-src="https://www.youtube.com/embed/DWRcNpR6Kdc"
+                      data-bs-target="#videoModal"
+                    >
+                      <span></span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 wow fadeInRight" data-wow-delay="0.4s">
+            <div class="appointment-form rounded p-5">
+              <p class="fs-4 text-uppercase text-primary">Get In Touch</p>
+              <h1 class="display-5 mb-4">Get Appointment</h1>
+              <form>
+                <div class="row gy-3 gx-4">
+                  <div class="col-xl-6">
+                    <input
+                      type="text"
+                      class="form-control py-3 border-primary bg-transparent text-white"
+                      placeholder="First Name"
+                    />
+                  </div>
+                  <div class="col-xl-6">
+                    <input
+                      type="email"
+                      class="form-control py-3 border-primary bg-transparent text-white"
+                      placeholder="Email"
+                    />
+                  </div>
+                  <div class="col-xl-6">
+                    <input
+                      type="phone"
+                      class="form-control py-3 border-primary bg-transparent"
+                      placeholder="Phone"
+                    />
+                  </div>
+                  <div class="col-xl-6">
+                    <select
+                      class="form-select py-3 border-primary bg-transparent"
+                      aria-label="Default select example"
+                    >
+                      <option selected>Your Gender</option>
+                      <option value="1">Male</option>
+                      <option value="2">FeMale</option>
+                      <option value="3">Others</option>
+                    </select>
+                  </div>
+                  <div class="col-xl-6">
+                    <input
+                      type="date"
+                      class="form-control py-3 border-primary bg-transparent"
+                    />
+                  </div>
+                  <div class="col-xl-6">
+                    <select
+                      class="form-select py-3 border-primary bg-transparent"
+                      aria-label="Default select example"
+                    >
+                      <option selected>Department</option>
+                      <option value="1">Physiotherapy</option>
+                      <option value="2">Physical Helth</option>
+                      <option value="2">Treatments</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <textarea
+                      class="form-control border-primary bg-transparent text-white"
+                      name="text"
+                      id="area-text"
+                      cols="30"
+                      rows="5"
+                      placeholder="Write Comments"
+                    ></textarea>
+                  </div>
+                  <div class="col-12">
+                    <button
+                      type="button"
+                      class="btn btn-primary text-white w-100 py-3 px-5"
+                    >
+                      SUBMIT NOW
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div> -->
+    <!-- Modal Video -->
+    <div
+      class="modal fade"
+      id="videoModal"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content rounded-0">
+          <div class="modal-header">
+            <h5 class="modal-title" id="exampleModalLabel">Youtube Video</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <!-- 16:9 aspect ratio -->
+            <div class="ratio ratio-16x9">
+              <iframe
+                class="embed-responsive-item"
+                src=""
+                id="video"
+                allowfullscreen
+                allowscriptaccess="always"
+                allow="autoplay"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Book Appointment End -->
+
+    <!-- Blog Start -->
+    <div class="container-fluid  blog "  >
+      <div class="container ">
+        <div class="section-title py-2  wow fadeInUp" data-wow-delay="0.1s">
+          <div class=" ">
+            <h4 class=" px-3 mb-0">هدف ما</h4>
+          </div>
+          <div>
+          </div  >
+          <h1 class="display-5 mb-5">
+            درمان موثر فیزیوتراپی
+          </h1>       
+        </div>
+
+
+        <div class="row g-4 justify-content-center">
+          <div
+            class="col-md-6 col-lg-6 col-xl-4 wow fadeInUp"
+            data-wow-delay="0.1s"
+          >
+            <div class="blog-item rounded"  >
+              <div class="blog-img">
+                <img src="img/blog-1.jpg" class="img-fluid w-100" alt="Image" />
+              </div>
+              <div class="blog-centent p-4">
+                <div class="d-flex justify-content-between mb-4">               
+                </div>              
+                <a href="#" class="h4"
+                  >اختلالات اسکلتی عضلانی و بیماری‌ها  </a
+                >
+                <p class="my-4">
+                     فیزیوتراپی در بسیاری از زمینه‌ها مثل قلب، نورولوژی، ورزشی و ... میتوانددر پیشگیری و درمان  نقش موثری ایفا کند
+                </p>
+                <a
+                  href="#"
+                  class="btn btn-primary rounded-pill text-white py-2 px-4 mb-1"
+                  > برای آشنایی بیشتر کلیک کنید  </a
+                >
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-md-6 col-lg-6 col-xl-4 wow fadeInUp"
+            data-wow-delay="0.3s"
+          >
+            <div class="blog-item rounded">
+              <div class="blog-img">
+                <img src="img/blog-2.jpg" class="img-fluid  " alt="Image" />
+              </div>
+              <div class="blog-centent p-4">
+                <div class="d-flex justify-content-between mb-4">              
+                </div>
+                <a href="#" class="h4"
+                  >
+                      فیزیوتراپی و پیشگیری ازآسیب   </a
+                >
+                 <p class="my-4">
+                    ارزیابی اسکلتی عضلانی در افراد سالم توسط فیزیوتراپیست می‌تواند در پیشگیری از آسیب‌های شغلی، ورزشی و ... موثر باشد
+                </p> 
+                 <a
+                  href="#"
+                  class="btn btn-primary rounded-pill text-white py-2 px-4 mb-1"
+                  >برای آشنایی بیشتر کلیک کنید</a
+                > 
+              </div>
+            </div>
+          </div>
+
+
+          <div
+            class="col-md-6 col-lg-6 col-xl-4 wow fadeInUp"
+            data-wow-delay="0.5s"
+          >
+            <div class="blog-item rounded">
+              <div class="blog-img">
+                <img src="img/blog-3.jpg" class="img-fluid w-100" alt="Image" />
+              </div>
+              <div class="blog-centent p-4">
+                 <div class="d-flex justify-content-between mb-4">
+                </div>   
+                <a href="#" class="h4">روش ها و تکنیک های فیزیوتراپی</a>
+                <p class="my-4">
+                    در فیزیوتراپی برای درمان بیماران با توجه به شرایط و نوع بیماری از تکنیک و روش ها مختلفی  مثل موبیلیزیشن استفاده می‌شود. 
+                </p>
+                <a
+                  href="#"
+                  class="btn btn-primary rounded-pill text-white py-2 px-4 mb-1"
+                  >برای آشنایی بیشتر کلیک کنید</a>
+              </div>
+            <!-- </div> -->
+          </div>
+          </div>
+          
+    <!-- Blog End -->
+
+          <!-- Book Appointment Start -->
+          <div class="container-fluid appointment ">
+            <div class="container py-5">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6 wow  " data-wow-delay="0.2">
+                        <div class="section-title text-end">
+                             <h1 class="display-4 mb-4" > نگاه دقیق به بیماریTOS</h1>
+                            <p class="mb-4" style="color: black;">نگاه دقیقی به بیماری TOS شانه درد به دلیل درگیری عروق و اعصاب دست</p>
+                            <div class="row g-4">
+                                <div class="col-sm-6">
+                                    <div class="d-flex flex-column h-100">                   
+                                        <div class="text-start mb-4">
+                                            <a href="#" class="btn btn-primary rounded-pill text-white py-3 px-5">   اطلاعات بیشتر</a>
+                                        </div>
+                                    </div>
+                                </div>                               
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 wow  " data-wow-delay="0.4s"  >
+                      <div class="col-sm-6">
+                        <div class="video h-100">
+                            <img src="img/video-img.jpg" class="img-fluid rounded w-100 h-100" style="object-fit: cover;" alt="">
+                            <button type="button" class="btn btn-play" data-bs-toggle="modal" data-src="https://www.youtube.com/embed/DWRcNpR6Kdc" data-bs-target="#videoModal">
+                                <span></span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Modal Video -->
+        <div class="modal fade" id="videoModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content rounded-0">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalLabel">  Video</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <!-- 16:9 aspect ratio -->
+                        <div class="ratio ratio-16x9">
+                            <iframe class="embed-responsive-item" src="" id="video" allowfullscreen allowscriptaccess="always"
+                                allow="autoplay"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Book Appointment End -->
+
+    <!-- Footer Start -->
+    <div class="container-fluid footer  wow fadeIn" data-wow-delay="0.2s">
+      <div class="container py-5">
+        <div class="row g-5">
+          <div class="col-md-12 col-lg-6 col-xl-3">
+            <div class="footer-item d-flex flex-column">
+              <h5 class="text-white mb-4">
+                دکتر صالح ناصری، فیزیوتراپیست
+              </h5>
+              <p>
+                دکتر صالح ناصری، دکتری تخصصی فیزیوتراپی
+فیزیوتراپیست سابق تیم های ملی وزنه برداری و تکواندو      
+              </p>
+              <div class="d-flex align-items-center">
+                 <a
+                  class="btn-square btn btn-primary text-white rounded-circle mx-1"
+                  href="https://www.facebook.com/profile.php?id=100008316828697" 
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+                 
+                <a
+                  class="btn-square btn btn-primary text-white rounded-circle mx-1"
+                  href="https://www.instagram.com/drsalehnaseri/"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a
+                  class="btn-square btn btn-primary text-white rounded-circle mx-1"
+                  href=""
+                  ><i class="fab fa-linkedin-in"></i
+                ></a>
+                <a
+                class="btn-square btn btn-primary text-white rounded-circle mx-1"
+                href="https://t.me/drsalehnaseri"
+                ><i class="fab fa-telegram"></i
+              ></a>
+               </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-6 col-xl-3">
+            <div class="footer-item d-flex flex-column">
+              <h4 class="mb-4 text-white"> لینک های مفید</h4>
+              <a href=" "><i class="fas fa-angle-left me-2"></i>
+                برای دریافت مشاوره رایگان از طریق ربات تله ویزیت در تلگرام کلیک کنید​
+                </a>
+              <a href="http://iran-pta.ir/fa"><i class="fas fa-angle-left me-2"></i> سایت انجمن فیزیوتراپی ایران</a>
+              <a href="https://membersearch.irimc.org/"><i class="fas fa-angle-left me-2"></i> احراز هویت پزشک و اعضای نظام پزشکی</a>
+              <a href="contact.html"><i class="fas fa-angle-left me-2"></i> ارتباط با ما  </a>
+            </div>
+          </div>
+            
+          <div class="col-md-6 col-lg-6 col-xl-3">
+            <div class="footer-item d-flex flex-column">
+              <h4 class="mb-4 text-white">  راه‌های ارتباطی</h4>
+              <a>                 <i class="fa fa-map-marker-alt me-2"></i>  رشت، ایران 
+              </a>
+              
+              <a  href="mailto:saleh.naseri@yahoo.com"><i class="fas fa-envelope me-2"></i> saleh.naseri@yahoo.com</a
+              >
+              <a  href="mailto:saleh.naseri@yahoo.com"
+                ><i class="fas fa-envelope me-2"></i> saleh.naseri@yahoo.com</a >
+              <a href="tel:+09368848083 "><i class="fas fa-phone me-2"></i> 09368848083    </a>
+              <a href="tel:+09368848083 " class="mb-3"
+                ><i class="fas fa-print me-2"></i> 09368848083 </a >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright py-4">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-12 text-center text-md-end mb-md-0">
+            <span class="text-white"><a href="#">
+              <i class="fas fa-copyright text-light me-2"></i>
+                وبسایت شخصی دکتر صالح ناصری، فیزیوتراپیست</a>  
+                   تمامی حقوق متعلق است به دکتر صالح ناصری، استفاده از مطالب با ذکر منبع بلامانع است </span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Copyright End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-primary btn-lg-square back-to-top"
+      ><i class="fa fa-arrow-up"></i
+    ></a>

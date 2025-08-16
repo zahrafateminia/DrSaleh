@@ -1,0 +1,10 @@
+.massi{
+    background-image:url("images/sliders/give-hand.png");
+    background-repeat:no-repeat;
+    background-position:center;
+}
+ 
+@media (max-width: 780px) {
+    .massi {
+      background-image:url("images/sliders/sono-divar.jpg")}
+    }
